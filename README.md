@@ -2,7 +2,7 @@
 
 ### Python & AI/ML Engineer — Automation, Chatbots & Agentic AI
 
-BS Computer Science, FAST-NUCES '26 | Science and Research Expert — Deaimer (verified) | Pakistan
+BS Computer Science, FAST-NUCES '26 | Science and Research Expert — Deaimer (verified) | Faisalabad, Punjab, Pakistan
 
 [LinkedIn](https://www.linkedin.com/in/syedghanii/) · [Fiverr](https://www.fiverr.com/syedghani1) · [GitHub](https://github.com/syedghani221-netizen)
 
@@ -10,7 +10,7 @@ BS Computer Science, FAST-NUCES '26 | Science and Research Expert — Deaimer (v
 
 ## About Me
 
-I'm a **Computer Science graduate from FAST-NUCES (2022–2026)** building Python automation, AI chatbots and agentic AI tools that do real work. My strongest work is in **Python — Flask and FastAPI backends, LLM APIs, LangChain and LangGraph** — with React on the frontend where a project needs it.
+I'm a **Computer Science graduate from FAST-NUCES (2022–2026)**, building projects that combine strong DSA with Python automation, AI chatbots and agentic AI tools that do real work. My strongest work is in **Python — Flask and FastAPI backends, LLM APIs, LangChain and LangGraph** — with React on the frontend where a project needs it.
 
 I build automation scripts that clean messy data, chatbots that answer from real documents, and agents that plan, call tools and finish multi-step work. Verified as a **Science and Research Expert with Deaimer**, where I author hard, real tasks from my own work.
 
@@ -27,6 +27,7 @@ I build automation scripts that clean messy data, chatbots that answer from real
 | Area | Technologies and concepts |
 | --- | --- |
 | Languages | Python, JavaScript, SQL |
+| Core CS | Data Structures & Algorithms |
 | Backend | Flask, FastAPI, REST APIs, JWT, WebSockets |
 | AI & ML | OpenAI / LLM APIs, LangChain, LangGraph, RAG, Prompt engineering, PyTorch, OCR |
 | Data & automation | Excel automation (openpyxl), Web scraping, Streamlit |
