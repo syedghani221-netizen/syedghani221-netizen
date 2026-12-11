@@ -93,6 +93,14 @@ I build automation scripts that clean messy data, chatbots that answer from real
 
 ## Experience
 
+**Science and Research Expert — Deaimer**
+
+*Dec 2026 – Present · Remote, Pakistan*
+
+- Author hard, real evaluation tasks from my own work, with verified answers and tests.
+- Review how frontier AI models handle the tasks and document where they fall short.
+- Every task passes automated checks and senior expert peer review.
+
 **Freelance Python Developer — Freelance / Self-employed**
 
 - Python automation and AI work for a client in Pakistan — automation scripts, chatbots and AI tools built to order.
