@@ -101,15 +101,11 @@ I build automation scripts that clean messy data, chatbots that answer from real
 - Review how frontier AI models handle the tasks and document where they fall short.
 - Every task passes automated checks and senior expert peer review.
 
-**Freelance Python Developer — Freelance / Self-employed**
-
-- Python automation and AI work for a client in Pakistan — automation scripts, chatbots and AI tools built to order.
-
 ## Education
 
 **BS Computer Science — FAST-NUCES**
 
-*2022 – 2026*
+*Graduated 2026*
 
 **FSc Pre-Engineering — Kips College**
 
