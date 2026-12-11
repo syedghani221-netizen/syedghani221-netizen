@@ -4,7 +4,7 @@
 
 BS Computer Science, FAST-NUCES '26 | Science and Research Expert — Deaimer (verified) | Faisalabad, Punjab, Pakistan
 
-[LinkedIn](https://www.linkedin.com/in/syedghanii/) · [Fiverr](https://www.fiverr.com/syedghani1) · [GitHub](https://github.com/syedghani221-netizen)
+[LinkedIn](https://www.linkedin.com/in/syedghanii/) · [Projects](https://github.com/syedghani221-netizen?tab=repositories) · [Email](syedghani221@gmail.com) 
 
 ---
 
