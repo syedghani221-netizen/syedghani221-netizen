@@ -1,10 +1,10 @@
 # Syed Noor Ul Ghani
 
-### Python & AI/ML Engineer — Automation, Chatbots & Agentic AI
+### Python & AI/ML Engineer · Full-Stack Development — Automation, Chatbots & Agentic AI
 
 BS Computer Science, FAST-NUCES '26 | Science and Research Expert — Deaimer (verified) | Faisalabad, Punjab, Pakistan
 
-[LinkedIn](https://www.linkedin.com/in/syedghanii/) · [Projects](https://github.com/syedghani221-netizen?tab=repositories) · [Email](syedghani221@gmail.com) 
+[Portfolio](https://syed-noor-ul-ghani-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/syedghanii/) · [Projects](https://github.com/syedghani221-netizen?tab=repositories) · [Email](mailto:syedghani221@gmail.com) 
 
 ---
 
@@ -29,10 +29,11 @@ I build automation scripts that clean messy data, chatbots that answer from real
 | Languages | Python, JavaScript, SQL |
 | Core CS | Data Structures & Algorithms |
 | Backend | Flask, FastAPI, REST APIs, JWT, WebSockets |
+| Full-stack development | React, FastAPI, REST APIs, WebSockets, JWT auth |
 | AI & ML | OpenAI / LLM APIs, LangChain, LangGraph, RAG, Prompt engineering, PyTorch, OCR |
 | Data & automation | Excel automation (openpyxl), Web scraping, Streamlit |
-| Tools | Git & GitHub |
-| Currently learning | Docker, Cloud deployment, Claude Code, Fine-tuning |
+| Tools | Git & GitHub, Docker, AWS EC2 |
+| Currently learning | Claude Code, Fine-tuning |
 
 ## Featured Projects
 
@@ -115,4 +116,4 @@ I build automation scripts that clean messy data, chatbots that answer from real
 
 Interested in Python automation, AI chatbots and agentic AI that does real work.
 
-**[LinkedIn](https://www.linkedin.com/in/syedghanii/) · [Fiverr](https://www.fiverr.com/syedghani1) · [GitHub](https://github.com/syedghani221-netizen)**
+**[Portfolio](https://syed-noor-ul-ghani-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/syedghanii/) · [Fiverr](https://www.fiverr.com/syedghani1) · [GitHub](https://github.com/syedghani221-netizen)**
